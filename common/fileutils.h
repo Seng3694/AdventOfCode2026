@@ -20,7 +20,7 @@ static bool fileutils_read_all(const char *file_name, char **out, size_t *length
   fclose(f);
   buffer[size] = '\0';
   *out = buffer;
-  *length = size + 1;
+  *length = size - 1;
   return true;
 }
 
